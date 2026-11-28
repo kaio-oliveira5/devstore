@@ -97,3 +97,10 @@ ChatGPT foi utilizado como apoio no planejamento, criação inicial de estrutura
 - Deploy e HTTPS.
 - Autenticação para histórico de pedidos (a consulta por e-mail é demonstrativa).
 - Entrega segura dos arquivos digitais após pagamento confirmado.
+
+## Troubleshooting
+- Se a API não responder, confira se o backend está ativo em `http://localhost:8000`.
+- Se o catálogo estiver vazio, execute `python manage.py seed_products`.
+- Se o banco mudou, execute `python manage.py makemigrations store payments` e `python manage.py migrate`.
+- Se `npm install` falhar, verifique a conexão e a versão do Node (20+).
+- A loja usa imagens externas de demonstração; substitua por assets locais antes de um deploy definitivo.
